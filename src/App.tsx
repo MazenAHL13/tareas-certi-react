@@ -3,13 +3,19 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 import { Title } from './components/Title'
+import EventList from './components/EventList'
 
 function App() {
   const [count, setCount] = useState(0)
+  const events = ["Conferencia React", "Hackathon JS", "Meetup Devs"];
 
   return (
     <>
       <Title name = "picante" title = "palitos"></Title>
+      <div>
+        <h1>events</h1>
+        <EventList events={events} />
+      </div>
       <div>
         <a href="https://vite.dev" target="_blank">
           <img src={viteLogo} className="logo" alt="Vite logo" />
