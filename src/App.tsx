@@ -4,6 +4,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import { Title } from './components/Title'
 import EventList from './components/EventList'
+import Attendance from './components/Attendance'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -11,6 +12,7 @@ function App() {
 
   return (
     <>
+      <Attendance />
       <Title name = "picante" title = "palitos"></Title>
       <div>
         <h1>events</h1>
